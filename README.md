@@ -1,15 +1,8 @@
 # Backups & Journaling
 
-A hands-on lab exploring data protection strategies for Data Security Concepts (CIT245)
-at T.A. Marryshow Community College.
+A hands-on exploration of data protection strategies, covering creating and scheduling a cloud backup using the free tier of iDrive and enabling real-time journaling through iDrive's Continuous Data Protection feature to protect files between scheduled backups.
 
-## Overview
-
-This lab covers two key approaches to managing risk through data copying:
-
-- Creating and scheduling a cloud backup using the free tier of iDrive
-- Enabling real-time journaling through iDrive's Continuous Data Protection feature
-  to protect files between scheduled backups
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/2ad12a11-4f13-4f31-88f4-529153500a6b" />
 
 ## Lab Activities
 
@@ -83,6 +76,6 @@ Continuous Data Protection settings reviewed:
 - OS: Windows 11
 - Tools: iDrive Free desktop application, Microsoft Word, File Explorer
 
-## License
+<br>
 
-<strong>[&copy; 2026 Ahndre Walters](https://github.com/AhndreWalters/Backups-and-Journaling/blob/main/LICENSE) · Backups & Journaling · TAMCC Data Security Concepts Course · College Course Assignment</strong>
+<strong>[&copy; 2026 Ahndre Walters](https://github.com/AhndreWalters/Backups-and-Journaling/blob/main/LICENSE)</strong>
